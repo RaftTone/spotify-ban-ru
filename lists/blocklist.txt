@@ -1169,6 +1169,7 @@
 3kYUnPkuC2xCH8ybWZ19Ky # Юрий Антонов | RU, пошук за іменем
 5Ymnb5Q1Qg6ZI6cEz0kloG # Yuri Antonov | RU, пошук за іменем
 2ObRRCiexYaowEeqv0zwQG # SHAMAN | RU, додано власником
+4jA3D3OF2Y9fU9GcWiPYVv # Гарик Сукачев | RU, ru.wikipedia
 # --- Рішення автора: виконують російські пісні / працюють на російську аудиторію ---
 7uH6CJjqK71HlHW4WHNAJg # Verka Serduchka | рішення автора
 4mlnqPmJ0X48wYCNzaTJPQ # Верка Сердючка | рішення автора
@@ -2325,7 +2326,6 @@
 44T03OWDUjwDgg4IYgFCWi # MARUV | виступала на окупованих територіях
 7ISHAmPtiOEKYUGjMSu6hd # ANNA MARIA | виступала на окупованих територіях
 0HlxL5hisLf59ETEPM3cUA # Scooter | виступали на окупованих територіях
-2rC7t19zOtFIcJvmi6lH1i # Alina Pash | виступала на окупованих територіях
 04pgbTmxJbzxlVSV0sHLAV # Noggano | виступав на окупованих територіях
 2a1gS6kQ6ufP9czhUXP9ir # Gorilla Zippo | виступав на окупованих територіях
 6T8ipjQJ9hGbccKdKnsUUn # КамызякиБэнд | виступали на окупованих територіях
@@ -2338,6 +2338,12 @@
 2RRsSauHi9EYx8AUmJMwkL # Joe Lynn Turner | підтримує Росію
 7yy1z6ahPRPKWXOp2z0CPp # Emir Kusturica | підтримує Росію
 7L6u6TyhjuwubrcojPeNgf # Burzum | підтримує Росію
+1n8ek7PmL6kxKwwtTukNCp # Никита Михалков | санкції ЄС і України за підтримку вторгнення, ru.themoscowtimes.com
+44SFS3XSaxGizLWCt4DrNR # Михаил Боярский | підтримав вторгнення, санкції України, ru.wikipedia
+2m43zpbC55ligeXxv7DrTF # Дмитрий Харатьян | провоєнні концерти, санкції України, war-sanctions.gur.gov.ua/en/sanctions/persons/9014
+2hUZQuMjwH3YR0wtuqPsHe # Станислав Садальский | заявив про підтримку вторгнення, ru.wikipedia
+5kdvVEhPp8oLM8wcYMLn1a # Кубанский казачий хор | концерт «Своих не бросаем» 2022, медаль «За освобождение Крыма», rg.ru
+7hBxJDok3cMASgeUTTGGFP # Регина Тодоренко | санкції РНБО 2022 за підтримку політики Путіна, gordonua.com
 # --- Рішення автора: російськомовні, російська аудиторія ---
 1t6OTC1dbNIqb1jOUnfVQf # Марія Чайковська | рішення автора
 1QljgLVnBEZge237LSpemA # Какая Разница | рішення автора
@@ -2629,3 +2635,98 @@
 6va0AinJ02XSh0wv21VFEQ # Карась К.М.С. | колаб з Брутто
 0uKdTuipbNbjg3H4rMZqlf # Meep | колаб з Брутто
 4Nl6PVYLwbCFfr3UqQlFtE # Volac | рішення автора
+# --- Minecraft-блогери та дитячі ютубери (04.12.2026): плейлист «ПЕСНИ МАЙНКРАФТЕРОВ» і «Фанатам також подобається» ---
+1FUNYHIxBFOi2TrlXQBjNV # Юни | RU, wikireality.ru/wiki/Юни
+7bo1lLecvqb6EjLVPHtnun # Юни (2-й профіль) | RU, lololoshka.fandom.com/ru/wiki/Юни
+7p3a4laef9S7JHsNQUYkPG # Компот | RU, Wikidata Q113550124
+7hWYGKlWRqdU12qJT9aTKY # Компот (2-й профіль) | RU, Wikidata Q113550124
+1IRJAL0xxU0rMKAo6nzdM5 # Фиксай | RU, parents.ru (Таганрог, Москва)
+6eDvQfUftd3lGzvKOI5Tal # Фикс (FixPlay) | RU, lololoshka.fandom.com/ru/wiki/FixPlay
+3g6Eoij7hBnHzShTqv9Quk # ЕвгенБро | RU, wikireality.ru/wiki/ЕвгенБро
+7HOI4Ufcc9Ptehb9fN2v6j # СКРЕТЧ | RU, wikireality.ru/wiki/Скретч
+5a5Lck394rKczWnbMOVMPn # Топовский | RU, kompot.fandom.com/ru/wiki/Максим_Топовский
+2BuwgOhB6hGh7sRUITqNK8 # Jeka_play | RU, edison.fandom.com/ru/wiki/Жека_Плей
+1TYx6pWDsMewwsOuRFze2f # Yellow Fire | RU, MusicBrainz
+1PzD3R8P5ePHA1K5fePqnS # Ksenon | RU, Discogs (Саратов)
+3AbHH8GsVoStc2V3tgjltn # Милана Филимонова | RU, 24smi.org
+3ZOyz0QfFw8SHec7BQTNyY # Тёма Туленов | RU, steepmen.ru (Пенза)
+6bz1KEu747YzGB5InfIT1G # MCКАРАМЕЛЬКА | RU, gmprod.agency (Саратов, Москва)
+7F2ZcKqb16HtTqwqP1Riam # SteshOK | RU, uznayvse.ru
+73YQOs1HWdvJCjYBtpH1wS # Оля Кекс | RU, stuki-druki.com
+1SOzvzHsn3eEnI8LYRKHJH # Прохор Чеховской | RU, ru.wikipedia
+3VDmXhkWd2OjHiPHUloI0m # PRIPUT | RU, 24smi.org (Брянськ)
+1BGZBb9tKof2ObXBRSYBU2 # Аришнев | RU, 24smi.org
+# --- Рішення автора: російськомовні пісні про ігри (Minecraft, Roblox тощо) та згенерована російськомовна музика; країна не підтверджена ---
+1me9zlS7O3mvmgb5eYPJ8b # Райм | російськомовні Minecraft-пісні, канал вказує Росію
+2307jTkk2V1JRwYZx9ETyY # ZeeMan | російськомовні Minecraft-пісні
+1EZXcBQ2lhhCHcEYGVdzrY # Веля | російськомовні пісні про Standoff 2
+7ihIkbN89pu3YSOfb8DnVV # KVINKA | російськомовні Roblox-пісні
+3O7IMobPrla4Ld5AoKOjcI # SAASHA | російськомовні пісні, дуети з KVINKA
+4pajoSzfMdR5jXCtp12Cv8 # Дабл Бабл | російськомовні дитячі пісні
+09E9fv8OywqvViT9exCPJQ # Feliks-ks | російськомовні ігрові пісні
+06bhyyNsXyKDaxjkzJRSCc # Viliriti | російськомовні Among Us-пісні
+4fc7YFgyYgjkGJAinszKeg # Amy Leeman | російськомовні мем-пісні
+1Yi7foUI5iEbz7Q4Mh01oM # Бемон | російськомовні мем-пісні
+1SjZJvHikT1A9K8PKoIuNQ # Timerik | російськомовні Roblox-пісні
+70ahHabCiRxt2261B7W7p3 # Gulyashik | російськомовні Roblox/Minecraft-пісні
+2IeDC23cWN7z3QDBxqqCma # VanDiBog | російськомовні дитячі пісні
+2n9TvK8Rz1eXrn9Pc6VRJp # Дедок | російськомовні пісні
+4yGkcYhaGLAeyP0yp8HXZU # TheFrodesDiD | російськомовні Minecraft-пісні
+6KHu3Q8TdqOFHofdS0thK4 # небуди | російськомовні мем-пісні (Ksenon)
+4cO96euNoJcUV64C3QPJkW # MEMNAYA PAPKA | російськомовний мем-реп (з Ksenon)
+1QUyCSt1R2uVYsm6BVF2Ji # ckkpss | російськомовні мем-пісні
+59maRvVDJfRpYasXpSpTRX # Зеленые динозавры с лазерами из глаз | російськомовні мем-пісні
+1hqPoQ4ygIEttexOevD5xv # Lemaier | російськомовні Roblox/Minecraft-пісні
+0nD2j62AddvbgMaVr2tt9N # MINECRAFT BOY | російськомовні Minecraft-пісні
+32j41DPyLYOy6Tia4Imnos # Маша Мурашкина | схоже на згенеровану російськомовну попсу
+3mjIHMoApn1alXXgJ3fElo # Константин Муллов | схоже на згенеровану російськомовну естраду
+7bVwPjP7eXLMypr4m4Kwyp # Настоящий мужчина | схоже на згенеровану російськомовну попсу
+5Smp3t4QqCBupm8sTbBz3g # Евтела | постійна співавторка Солова (RU), MusicBrainz
+6JfN2Me3z9Q3hG4wViFbMo # Сказки Для Детей | російськомовна контент-ферма казок
+26tFagCEouv4yzvcF2ZjeA # Сказки на Ночь | російськомовна контент-ферма казок
+2KJiIDucpDe4GKRf8AAhIy # Народные Сказки Для Детей | російськомовна контент-ферма казок
+2ohe4z9rHfxZNHCOvXPpud # Детские сказки | російськомовна контент-ферма казок
+3MpKJgyK049c0mBeBFZbg8 # Песни для малышей | російськомовна контент-ферма
+7afcGF8r5F157PYuGmh88P # Песни для малышей (2-й профіль) | російськомовна контент-ферма
+4SNxGO8dPzbdjVamGimus6 # Ансамбль Детские Песни | російськомовна контент-ферма
+5AqtMW3Lhmhkz5UBzdRL4U # Детский шансон | російськомовний блатний шансон дитячим голосом
+3XeDTfT7EYEUyXxlRfqPsK # Аудиокнига в кармане | російськомовні аудіокниги (Максим Доронин)
+750pJP7CkBSfUCn8DdhHPL # МУЛЬТФИЛЬМЫ | російськомовна контент-ферма колискових
+# --- Мультфільми та дитячий контент з Росії (04.12.2026) ---
+1VVB3xeTPWXDbMUPhM4ynT # Смешарики | RU, ru.wikipedia (Riki, Санкт-Петербург)
+2loYm4W41Attn4eJqZK7nJ # Малышарики | RU, ru.wikipedia (Riki)
+2mQcbtY42jqRQzP1P1td0s # Барбарики | RU, kidsmusic.info; ℗ Театр песни Любаши
+5fCi4u0H4g8whXi3X9SduJ # Три Кота | RU, ru.wikipedia; ℗ АО «СТС»
+1DaAcKXo1oOil0tMqyRoci # Маша и Медведь | RU, ru.wikipedia (Animaccord, Москва)
+5le7GNcCgt0fMq4OlTMuwt # Три богатыря | RU, ru.wikipedia; ℗ студія «Мельница», СТВ
+3IOk8C1JEjZ4pT60by1xLL # Цветняшки | RU, kommersant.ru/doc/9027541; ℗ ООО «Платошка»
+1gkfH7VZL0rJRHeDeRTa8Q # Синий Трактор | RU, rtvi.com; ℗ Big Papa Media
+6UytT10yRM4nDE6XhbjPyK # Бурёнка Даша | RU, thetvdb.com
+1OHhds6Mqm95ALhY37SCfn # Непоседы | RU, ru.wikipedia (ансамбль, Москва)
+2hOn0IdL98j47pBDzHUOaF # МУЛЬТИВАРИК ТВ | RU, канал YouTube вказує Росію (vidiq)
+16dqY7N4tyAsNmBhdmjCc3 # Милана Пономаренко | RU, stuki-druki.com (Москва)
+3gWqMlpo82v3tk6VXh30gm # Санкт-Петербургский Государственный детский музыкальный театр Карамболь | RU, державний театр СПб
+3YDDfBycguqyJnWZdvOaWj # Фиксики | RU, ru.wikipedia (студія «Аэроплан», Москва)
+3FrjMToYHSh1AGNLLckmX7 # Антон Табаков | RU, ru.wikipedia («Простоквашино» 2018)
+1ZJMGkgTMYa7YwVdnGbF9v # Юлия Меньшова | RU, ru.wikipedia («Простоквашино» 2018)
+2IWgdNitCeOm4mrKiQl8Oh # Марина Бакина | RU, stuki-druki.com (Москва; російський дубляж «Энканто»)
+390e457vUEk0x0GP5o2kST # Таис Урумидис | RU, ru.wikipedia/Театр_мюзикла (Москва)
+2bwNGa0prhEKyQvsMZxgLo # Михаил Хрусталев | RU, MusicBrainz
+1PGkAYGrVoUFCNxdyFgOUs # Никита Лелявин | RU, ru.wikipedia/Энканто_(саундтрек) (російський дубляж)
+4NbZAiUKLw3KSNheewXDYS # Елизавета Шэйх | RU, ru.wikipedia/Энканто_(саундтрек) (російський дубляж)
+5v092981r8JqhHGqmbdzVL # Егор Жирнов | RU, ru.wikipedia/Энканто_(саундтрек) (російський дубляж)
+3sw3T5RlfSQo4DoSXIjg7c # Алиса Хилько | RU, ru.wikipedia (Росія на Дитячому Євробаченні 2016)
+3lHI50MpxU7l7kUoyRExuC # Юлия Надервель | RU, afisha.ru (театр «Карамболь», Санкт-Петербург)
+2diCCi48NO4XeSxvQ8wr8n # Марина Ланда | RU, ru.wikipedia (композиторка «Смешариков»)
+0FB3eMbC6UQGu1TEJ18wRo # Сергей Васильев | RU, Wikidata Q109469248 (композитор «Смешариков»; профіль змішаний з тезкою)
+2UDI8ThENbdOq8QpSIlTnj # Любаша | RU, ru.wikipedia (авторка «Барбариков»)
+# --- Інші російські виконавці з пошуку «мультфильм» (04.12.2026) ---
+2FCcN2rjUf2aOSFEg4oCq0 # Зульфия Чотчаева | RU, 24smi.org (Черкеськ)
+24LWyZ7BVTGGbVhw9acwSy # МурKISS | RU, MusicBrainz
+13CNLBEY8ClXpUn7qWwIpM # Солова | RU, MusicBrainz
+6Dof6cDb6RZxXRyWWBxBGC # хрися | RU, viberate.com (Санкт-Петербург)
+3m0Ik8jYAa9KYtKGtWeEXj # СЭДДИ СЭД | RU, MusicBrainz
+6rSChDc4zteS5rIH728wxA # Вячеслав Мясников | RU, ru.wikipedia («Уральские пельмени»)
+0FmPiIZDoNiGlQ4JIpG0Ve # Комментастика | RU, ru.wikipedia/Нейрослоп_в_музыке (згенерована музика)
+2XWiMScqzcUYMZAmHfkxd1 # Полынь Folk | RU, 24smi.org
+6huGWK3MJvn13ZioB8PeLy # ульяна мамушкина | RU, snob.ru (МТС Лейбл, Президентський фонд культурних ініціатив)
